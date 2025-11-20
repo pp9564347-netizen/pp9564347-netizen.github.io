@@ -1,0 +1,2818 @@
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Excelencia Empresarial - Estrena tu Auto Hoy</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Excelencia Empresarial - Créditos con capital privado para que estrenes tu auto nuevo modelo 2024, 2025 y 2026." />
+
+        <!-- Fuente Google -->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+        <!-- Iconos (opcional) -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+        <style>
+            :root {
+                --color-primario: #0a3d91;
+                --color-secundario: #118ab2;
+                --color-acento: #06d6a0;
+                --color-fondo: #f5f8ff;
+                --color-blanco: #ffffff;
+                --color-texto: #1b1d2a;
+                --sombra-suave: 0 16px 40px rgba(15, 35, 95, 0.15);
+                --radio-card: 18px;
+            }
+
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            html {
+                scroll-behavior: smooth;
+            }
+
+            body {
+                font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+                background: radial-gradient(circle at top left, #e3f2ff 0, #f5f8ff 45%, #ffffff 100%);
+                color: var(--color-texto);
+                line-height: 1.6;
+            }
+
+            a {
+                text-decoration: none;
+                color: inherit;
+            }
+
+            img {
+                max-width: 100%;
+                display: block;
+            }
+
+            /* Layout general */
+            .contenedor {
+                width: 90%;
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+            /* Header y navegación */
+            header {
+                position: sticky;
+                top: 0;
+                z-index: 50;
+                backdrop-filter: blur(12px);
+                background: linear-gradient(to right, rgba(10,61,145,0.96), rgba(17,138,178,0.96));
+                color: var(--color-blanco);
+                box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+            }
+
+            .nav {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 0.7rem 0;
+            }
+
+            .logo {
+                display: flex;
+                align-items: center;
+                gap: 0.6rem;
+            }
+
+            .logo img {
+                height: 48px;
+                width: auto;
+                border-radius: 10px;
+                background: #ffffff;
+                padding: 4px;
+            }
+
+            .logo-texto {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .logo-texto span:first-child {
+                font-weight: 700;
+                letter-spacing: 0.06em;
+                text-transform: uppercase;
+                font-size: 0.95rem;
+            }
+
+            .logo-texto span:last-child {
+                font-size: 0.8rem;
+                opacity: 0.9;
+            }
+
+            nav ul {
+                list-style: none;
+                display: flex;
+                gap: 1.4rem;
+                font-size: 0.95rem;
+            }
+
+            nav a {
+                position: relative;
+                padding-bottom: 2px;
+            }
+
+            nav a::after {
+                content: "";
+                position: absolute;
+                left: 0;
+                bottom: -4px;
+                width: 0;
+                height: 2px;
+                background: var(--color-acento);
+                border-radius: 999px;
+                transition: width 0.2s ease-in-out;
+            }
+
+            nav a:hover::after {
+                width: 100%;
+            }
+
+            .btn-cta-nav {
+                background: var(--color-acento);
+                color: #023047;
+                padding: 0.45rem 1rem;
+                border-radius: 999px;
+                font-weight: 600;
+                box-shadow: 0 10px 20px rgba(6, 214, 160, 0.3);
+                border: none;
+                cursor: pointer;
+                transition: transform 0.15s ease, box-shadow 0.15s ease;
+                font-size: 0.9rem;
+            }
+
+            .btn-cta-nav:hover {
+                transform: translateY(-1px);
+                box-shadow: 0 14px 26px rgba(6, 214, 160, 0.4);
+            }
+
+            /* Hero */
+            .hero {
+                padding: 3rem 0 2.5rem;
+            }
+
+            .hero-grid {
+                display: grid;
+                grid-template-columns: 1.1fr 1fr;
+                gap: 2.5rem;
+                align-items: center;
+            }
+
+            .badge-hero {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.5rem;
+                background: rgba(255,255,255,0.9);
+                border-radius: 999px;
+                padding: 0.3rem 0.9rem;
+                font-size: 0.75rem;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+                margin-bottom: 1rem;
+            }
+
+            .badge-hero i {
+                color: var(--color-secundario);
+            }
+
+            .hero h1 {
+                font-size: 2.6rem;
+                line-height: 1.1;
+                margin-bottom: 0.7rem;
+            }
+
+            .hero h1 span {
+                color: var(--color-primario);
+            }
+
+            .hero-sub {
+                font-size: 0.98rem;
+                max-width: 540px;
+                opacity: 0.88;
+                margin-bottom: 1.4rem;
+            }
+
+            .hero-acciones {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.9rem;
+                align-items: center;
+            }
+
+            .btn-primario {
+                background: var(--color-primario);
+                color: var(--color-blanco);
+                padding: 0.7rem 1.6rem;
+                border-radius: 999px;
+                font-weight: 600;
+                border: none;
+                cursor: pointer;
+                font-size: 0.95rem;
+                box-shadow: var(--sombra-suave);
+                transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+            }
+
+            .btn-primario:hover {
+                transform: translateY(-2px);
+                background: #082f6b;
+                box-shadow: 0 18px 40px rgba(8,47,107,0.35);
+            }
+
+            .btn-secundario {
+                background: rgba(255,255,255,0.9);
+                color: var(--color-primario);
+                padding: 0.7rem 1.4rem;
+                border-radius: 999px;
+                font-weight: 500;
+                border: 1px solid rgba(10,61,145,0.16);
+                cursor: pointer;
+                font-size: 0.9rem;
+                transition: background 0.15s ease, transform 0.15s ease;
+            }
+
+            .btn-secundario:hover {
+                background: #e3f2ff;
+                transform: translateY(-1px);
+            }
+
+            .hero-datos {
+                display: flex;
+                gap: 1.5rem;
+                margin-top: 1.5rem;
+                font-size: 0.85rem;
+            }
+
+            .hero-datos-item {
+                display: flex;
+                flex-direction: column;
+                gap: 0.2rem;
+            }
+
+            .hero-datos-item strong {
+                font-size: 1.1rem;
+            }
+
+            .hero-visual {
+                position: relative;
+            }
+
+            .hero-card {
+                background: linear-gradient(145deg, #0a3d91, #118ab2);
+                border-radius: 26px;
+                padding: 1.2rem 1.3rem;
+                color: var(--color-blanco);
+                box-shadow: var(--sombra-suave);
+                position: relative;
+                overflow: hidden;
+            }
+
+            .hero-card::before {
+                content: "";
+                position: absolute;
+                width: 220px;
+                height: 220px;
+                border-radius: 50%;
+                background: radial-gradient(circle, rgba(255,255,255,0.22), transparent 65%);
+                top: -60px;
+                right: -60px;
+                opacity: 0.9;
+            }
+
+            .hero-card-top {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 1.2rem;
+                position: relative;
+                z-index: 1;
+            }
+
+            .hero-card-label {
+                font-size: 0.8rem;
+                opacity: 0.9;
+            }
+
+            .hero-card-highlight {
+                font-size: 0.8rem;
+                background: rgba(6,214,160,0.12);
+                padding: 0.35rem 0.8rem;
+                border-radius: 999px;
+                display: inline-flex;
+                align-items: center;
+                gap: 0.4rem;
+            }
+
+            .hero-card-main {
+                display: flex;
+                gap: 1rem;
+                align-items: center;
+                position: relative;
+                z-index: 1;
+            }
+
+            .hero-car-shape {
+                flex: 1;
+                min-height: 110px;
+                border-radius: 22px;
+                background: radial-gradient(circle at 20% 0, rgba(255,255,255,0.3), transparent 60%), rgba(7, 30, 76, 0.55);
+                backdrop-filter: blur(8px);
+                position: relative;
+            }
+
+            .hero-car-shape::after {
+                content: "Auto nuevo 2025";
+                position: absolute;
+                left: 16px;
+                bottom: 10px;
+                font-size: 0.8rem;
+                font-weight: 500;
+                opacity: 0.9;
+            }
+
+            .hero-card-info {
+                font-size: 0.82rem;
+                max-width: 170px;
+            }
+
+            .hero-card-info strong {
+                display: block;
+                font-size: 1.05rem;
+                margin-bottom: 0.3rem;
+            }
+
+            .hero-card-footer {
+                display: flex;
+                justify-content: space-between;
+                margin-top: 1rem;
+                font-size: 0.8rem;
+                position: relative;
+                z-index: 1;
+            }
+
+            .hero-card-footer div span {
+                display: block;
+                font-size: 0.72rem;
+                opacity: 0.8;
+            }
+
+            .hero-card-footer strong {
+                font-size: 0.95rem;
+            }
+
+            /* Secciones genéricas */
+            section {
+                padding: 3rem 0;
+            }
+
+            section:nth-of-type(odd) {
+                background: rgba(255,255,255,0.7);
+            }
+
+            section:nth-of-type(even) {
+                background: rgba(243,246,255,0.7);
+            }
+
+            .titulo-seccion {
+                text-align: center;
+                font-size: 1.8rem;
+                margin-bottom: 0.6rem;
+                color: var(--color-primario);
+            }
+
+            .subtitulo-seccion {
+                text-align: center;
+                font-size: 0.9rem;
+                opacity: 0.75;
+                max-width: 520px;
+                margin: 0 auto 2rem;
+            }
+
+            /* Acerca de / Misión / Visión / Valores */
+            .grid-2 {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 2.2rem;
+                align-items: start;
+            }
+
+            .card {
+                background: var(--color-blanco);
+                border-radius: var(--radio-card);
+                padding: 1.4rem 1.6rem;
+                box-shadow: 0 14px 40px rgba(15, 35, 95, 0.08);
+            }
+
+            .card h3 {
+                font-size: 1.1rem;
+                margin-bottom: 0.6rem;
+                color: var(--color-primario);
+            }
+
+            .card p {
+                font-size: 0.9rem;
+            }
+
+            .lista-iconos {
+                list-style: none;
+                margin-top: 0.6rem;
+            }
+
+            .lista-iconos li {
+                display: flex;
+                align-items: flex-start;
+                gap: 0.5rem;
+                margin-bottom: 0.5rem;
+                font-size: 0.9rem;
+            }
+
+            .lista-iconos i {
+                margin-top: 3px;
+                color: var(--color-secundario);
+            }
+
+            .chips-valores {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.5rem;
+                margin-top: 0.7rem;
+            }
+
+            .chip {
+                padding: 0.35rem 0.8rem;
+                border-radius: 999px;
+                font-size: 0.78rem;
+                background: rgba(17,138,178,0.08);
+                color: var(--color-primario);
+                border: 1px solid rgba(17,138,178,0.18);
+            }
+
+            /* Proceso */
+            .pasos {
+                display: grid;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                gap: 1rem;
+            }
+
+            .paso {
+                background: var(--color-blanco);
+                border-radius: var(--radio-card);
+                padding: 1.1rem 1rem;
+                box-shadow: 0 12px 32px rgba(15, 35, 95, 0.06);
+                text-align: center;
+                font-size: 0.88rem;
+                position: relative;
+                overflow: hidden;
+            }
+
+            .paso-num {
+                width: 32px;
+                height: 32px;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0 auto 0.4rem;
+                font-weight: 600;
+                color: var(--color-primario);
+                background: rgba(10,61,145,0.1);
+            }
+
+            .paso h3 {
+                font-size: 0.98rem;
+                margin-bottom: 0.3rem;
+                color: var(--color-primario);
+            }
+
+            /* Catálogo */
+            #catalogo {
+                scroll-margin-top: 80px;
+            }
+
+            .filtro-legend {
+                text-align: center;
+                font-size: 0.9rem;
+                margin-bottom: 1.3rem;
+                opacity: 0.8;
+            }
+
+            .categorias-tabs {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 0.6rem;
+                margin-bottom: 1.4rem;
+            }
+
+            .tab {
+                padding: 0.4rem 0.9rem;
+                border-radius: 999px;
+                border: 1px solid rgba(10,61,145,0.18);
+                font-size: 0.82rem;
+                cursor: pointer;
+                background: rgba(255,255,255,0.85);
+                transition: background 0.16s ease, transform 0.16s ease, border 0.16s ease;
+            }
+
+            .tab.activo {
+                background: var(--color-primario);
+                color: var(--color-blanco);
+                border-color: transparent;
+                transform: translateY(-1px);
+            }
+
+            .categoria {
+                display: none;
+            }
+
+            .categoria.activa {
+                display: block;
+            }
+
+            .grid-autos {
+        display: flex;
+        gap: 1.3rem;
+        overflow-x: auto;
+        padding: 0.3rem 0 0.7rem;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+    }
+
+    .grid-autos::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    .grid-autos::-webkit-scrollbar-track {
+        background: rgba(10,61,145,0.05);
+        border-radius: 999px;
+    }
+
+    .grid-autos::-webkit-scrollbar-thumb {
+        background: rgba(10,61,145,0.35);
+        border-radius: 999px;
+    }
+
+    .tarjeta-auto {
+        background: var(--color-blanco);
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 18px 40px rgba(15, 35, 95, 0.12);
+        display: flex;
+        flex-direction: column;
+        transform: translateY(30px);
+        opacity: 0;
+        transition: transform 0.5s ease, opacity 0.5s ease, box-shadow 0.18s ease, transform 0.18s ease;
+        min-width: 260px;
+        max-width: 320px;
+        flex: 0 0 auto;
+        scroll-snap-align: start;
+    }
+
+            .tarjeta-auto.visible {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            .tarjeta-auto:hover {
+                transform: translateY(-4px) scale(1.01);
+                box-shadow: 0 24px 55px rgba(10,61,145,0.25);
+            }
+
+            .tarjeta-auto-img {
+                background: linear-gradient(135deg, #e3f2ff, #ffffff);
+                padding: 0.6rem;
+            }
+
+            .tarjeta-auto-img img {
+            border-radius: 14px;
+            object-fit: contain;
+            width: 100%;
+            height: 200px;   /* cuadro fijo */
+                background: #f3f6ff; /* para que no se vea vacío */
+            }
+            .tarjeta-auto-contenido {
+                padding: 0.9rem 1rem 1.1rem;
+                display: flex;
+                flex-direction: column;
+                gap: 0.3rem;
+                font-size: 0.86rem;
+            }
+
+            .tag-anio {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.25rem;
+                font-size: 0.68rem;
+                padding: 0.18rem 0.6rem;
+                border-radius: 999px;
+                background: rgba(6,214,160,0.08);
+                color: #058272;
+                font-weight: 500;
+            }
+
+            .tarjeta-auto-contenido h4 {
+                font-size: 0.98rem;
+                margin-top: 0.2rem;
+                color: var(--color-primario);
+            }
+
+            .precio-detalle {
+                display: flex;
+                justify-content: space-between;
+                font-size: 0.8rem;
+                margin-top: 0.3rem;
+            }
+
+            .precio-detalle span {
+                display: block;
+                opacity: 0.75;
+            }
+
+            .precio-detalle strong {
+                font-size: 0.9rem;
+            }
+
+            .tarjeta-auto-footer {
+                margin-top: 0.5rem;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                font-size: 0.78rem;
+            }
+
+            .tag-plan {
+                font-size: 0.75rem;
+                padding: 0.15rem 0.5rem;
+                border-radius: 999px;
+                border: 1px dashed rgba(10,61,145,0.3);
+            }
+
+            .btn-mas {
+                border: none;
+                background: transparent;
+                color: var(--color-secundario);
+                font-size: 0.78rem;
+                cursor: pointer;
+                display: inline-flex;
+                align-items: center;
+                gap: 0.25rem;
+            }
+
+            /* Testimonios / FAQ simple */
+            .testimonios {
+                display: grid;
+                grid-template-columns: 1.2fr 1fr;
+                gap: 1.8rem;
+            }
+
+            .testimonio {
+                background: var(--color-blanco);
+                padding: 1.1rem 1.2rem;
+                border-radius: var(--radio-card);
+                box-shadow: 0 14px 40px rgba(15, 35, 95, 0.08);
+                font-size: 0.88rem;
+                position: relative;
+                overflow: hidden;
+            }
+
+            .testimonio::before {
+                content: "“";
+                position: absolute;
+                font-size: 4rem;
+                color: rgba(10,61,145,0.1);
+                top: -16px;
+                left: 12px;
+            }
+
+            .testimonio strong {
+                display: block;
+                margin-top: 0.6rem;
+                font-size: 0.9rem;
+                color: var(--color-primario);
+            }
+
+            .faq {
+                font-size: 0.88rem;
+            }
+
+            .faq-item + .faq-item {
+                margin-top: 0.6rem;
+            }
+
+            .faq-item h4 {
+                font-size: 0.9rem;
+                color: var(--color-primario);
+            }
+
+            .faq-item p {
+                font-size: 0.86rem;
+            }
+
+            /* Aviso de privacidad */
+            .texto-legal {
+                font-size: 0.8rem;
+                max-width: 900px;
+                margin: 0 auto;
+                opacity: 0.9;
+            }
+
+            .texto-legal h3 {
+                font-size: 0.95rem;
+                margin: 0.6rem 0 0.3rem;
+                color: var(--color-primario);
+            }
+
+            .texto-legal ul {
+                padding-left: 1.4rem;
+                margin-bottom: 0.6rem;
+            }
+
+            .texto-legal li {
+                margin-bottom: 0.3rem;
+            }
+
+            /* Contacto y footer */
+            .contacto-grid {
+                display: grid;
+                grid-template-columns: 1.1fr 1fr;
+                gap: 2rem;
+            }
+
+            .formulario {
+                background: var(--color-blanco);
+                padding: 1.4rem 1.6rem;
+                border-radius: var(--radio-card);
+                box-shadow: 0 14px 40px rgba(15, 35, 95, 0.08);
+            }
+
+            .form-row {
+                display: flex;
+                gap: 0.8rem;
+            }
+
+            .campo {
+                margin-bottom: 0.7rem;
+                width: 100%;
+            }
+
+            label {
+                display: block;
+                font-size: 0.8rem;
+                margin-bottom: 0.18rem;
+            }
+
+            input, select, textarea {
+                width: 100%;
+                padding: 0.55rem 0.7rem;
+                border-radius: 999px;
+                border: 1px solid rgba(10,61,145,0.18);
+                font-family: inherit;
+                font-size: 0.86rem;
+                outline: none;
+                transition: border 0.15s ease, box-shadow 0.15s ease;
+            }
+
+            textarea {
+                border-radius: 14px;
+                min-height: 90px;
+                resize: vertical;
+            }
+
+            input:focus, select:focus, textarea:focus {
+                border-color: var(--color-secundario);
+                box-shadow: 0 0 0 1px rgba(17,138,178,0.15);
+            }
+
+            .info-contacto {
+                font-size: 0.86rem;
+            }
+
+            .info-contacto ul {
+                list-style: none;
+                margin-top: 0.6rem;
+            }
+
+            .info-contacto li {
+                margin-bottom: 0.4rem;
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+            }
+
+            .info-contacto i {
+                color: var(--color-secundario);
+            }
+
+            .redes {
+                margin-top: 0.8rem;
+                display: flex;
+                gap: 0.6rem;
+            }
+
+            .redes a {
+                width: 34px;
+                height: 34px;
+                border-radius: 50%;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                background: rgba(10,61,145,0.08);
+                color: var(--color-primario);
+                transition: background 0.16s ease, transform 0.16s ease;
+            }
+
+            .redes a:hover {
+                background: var(--color-primario);
+                color: var(--color-blanco);
+                transform: translateY(-2px);
+            }
+
+            footer {
+                background: #020b1a;
+                color: rgba(255,255,255,0.8);
+                font-size: 0.78rem;
+                padding: 1.4rem 0 1rem;
+            }
+
+            .footer-contenido {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 0.8rem;
+                align-items: center;
+            }
+
+            .footer-links {
+                display: flex;
+                gap: 1rem;
+                flex-wrap: wrap;
+            }
+
+            .footer-links a {
+                opacity: 0.8;
+            }
+
+            .footer-links a:hover {
+                opacity: 1;
+                text-decoration: underline;
+            }
+
+            /* Responsive */
+            @media (max-width: 960px) {
+                .hero-grid,
+                .grid-2,
+                .contacto-grid,
+                .testimonios {
+                    grid-template-columns: 1fr;
+                }
+
+                .hero {
+                    padding-top: 2rem;
+                }
+
+                .hero h1 {
+                    font-size: 2.15rem;
+                }
+
+                .pasos {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                }
+
+                .grid-autos {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                }
+            }
+
+            @media (max-width: 720px) {
+                nav ul {
+                    display: none; /* versión simple para móvil (podrías reemplazar con menú hamburguesa) */
+                }
+
+                .hero-datos {
+                    flex-direction: column;
+                    gap: 0.8rem;
+                }
+
+                .pasos {
+                    grid-template-columns: 1fr;
+                }
+
+                .grid-autos {
+                    grid-template-columns: 1fr;
+                }
+
+                .nav {
+                    padding: 0.55rem 0;
+                }
+
+                .hero {
+                    padding-bottom: 1.5rem;
+                }
+
+                section {
+                    padding: 2.3rem 0;
+                }
+            }
+            
+            .slider-controles {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 0.4rem;
+        font-size: 0.8rem;
+        opacity: 0.85;
+    }
+
+    .slider-btn {
+        border: none;
+        border-radius: 999px;
+        padding: 0.35rem 0.7rem;
+        background: rgba(10,61,145,0.06);
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        font-size: 0.78rem;
+        color: var(--color-primario);
+        transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .slider-btn:hover {
+        background: rgba(10,61,145,0.14);
+        transform: translateY(-1px);
+    }
+
+    .slider-pista-indicador {
+        font-size: 0.75rem;
+    }
+
+        </style>
+    </head>
+    <body>
+
+        <!-- HEADER -->
+        <header>
+            <div class="contenedor nav">
+                <div class="logo">
+                    <!-- Ajusta la ruta si tu logo tiene otro nombre -->
+                    <img src="logo.jpeg" alt="Logo Excelencia Empresarial">
+                    <div class="logo-texto">
+                        <span>Excelencia Empresarial</span>
+                        <span>Créditos para auto, vivienda y PyME</span>
+                    </div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#catalogo">Catálogo</a></li>
+                        <li><a href="#vivienda">Vivienda</a></li>
+                        <li><a href="#empresarial">Empresas PyME</a></li>
+                        <li><a href="#proceso">Proceso</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+                <button class="btn-cta-nav" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">
+                    Solicita tu crédito
+                </button>
+            </div>
+        </header>
+
+        <!-- HERO -->
+        <section id="inicio" class="hero">
+            <div class="contenedor hero-grid">
+                <div>
+                    <div class="badge-hero">
+                        <i class="fa-solid fa-car-side"></i>
+                        <span>Autos 2024–2026 · Vivienda · PyME · Capital privado</span>
+                    </div>
+                    <h1>
+                        Estrena tu <span>auto nuevo</span><br/>
+                        con un crédito hecho a tu medida.
+                    </h1>
+                    <p class="hero-sub">
+                    En <strong>Excelencia Empresarial</strong> acercamos a las personas y negocios a lo que necesitan:
+                    <strong>autos nuevos, vivienda y capital empresarial</strong>. Trabajamos con créditos de capital privado,
+                    planes claros y una asesoría que te acompaña desde la primera cotización hasta la firma.
+                    </p>
+                    <div class="hero-acciones">
+                        <button class="btn-primario" onclick="document.getElementById('catalogo').scrollIntoView({behavior:'smooth'})">
+                            Ver catálogo de autos
+                        </button>
+                        <button class="btn-secundario" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">
+                            Quiero una preaprobación
+                        </button>
+                    </div>
+                    <div class="hero-datos">
+                        <div class="hero-datos-item">
+                            <span>Plazos flexibles</span>
+                            <strong>Hasta 60 meses*</strong>
+                            <span>*Sujetos a evaluación</span>
+                        </div>
+                        <div class="hero-datos-item">
+                            <span>Enganches desde</span>
+                            <strong>10% del valor</strong>
+                            <span>De acuerdo a tu perfil</span>
+                        </div>
+                        <div class="hero-datos-item">
+                            <span>Respuestas en</span>
+                            <strong>24-48 horas</strong>
+                            <span>En créditos preaprobados</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-card">
+                        <div class="hero-card-top">
+                            <div class="hero-card-label">
+                                Tu plan de crédito
+                                <br><strong>Excelencia Empresarial</strong>
+                            </div>
+                            <div class="hero-card-highlight">
+                                <i class="fa-solid fa-shield-heart"></i>
+                                Capital privado · Sin letras pequeñas
+                            </div>
+                        </div>
+                        <div class="hero-card-main">
+                            <div class="hero-car-shape"></div>
+                            <div class="hero-card-info">
+                                <strong>Auto nuevo sin complicaciones</strong>
+                                Diseñamos un plan que se adapta a tus ingresos y metas,
+                                sin pasos innecesarios ni promesas irreales.
+                            </div>
+                        </div>
+                        <div class="hero-card-footer">
+                            <div>
+                                <span>Ejemplo mensualidad</span>
+                                <strong>$6,900 MXN*</strong>
+                            </div>
+                            <div>
+                                <span>Modelo</span>
+                                <strong>2025 · SUV urbana</strong>
+                            </div>
+                            <div>
+                                <span>Enganche</span>
+                                <strong>15%</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOSOTROS / MISIÓN / VISIÓN / VALORES -->
+        <section id="nosotros">
+            <div class="contenedor">
+                <h2 class="titulo-seccion">¿Quiénes somos?</h2>
+                <p class="subtitulo-seccion">
+                    Somos una empresa de capital privado dedicada a otorgar créditos para que personas y negocios como tú
+                    puedan estrenar un vehículo nuevo, acceder a su vivienda o impulsar su empresa, con trato humano y
+                    procesos transparentes.
+                </p>
+
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>Acerca de Excelencia Empresarial</h3>
+                        <p>
+                            En Excelencia Empresarial nacimos con una visión clara: <strong>soluciones financieras accesibles, transparentes y diseñadas para mejorar la vida de las personas y el crecimiento de los negocios.</strong>  
+                            No somos un banco; operamos con capital privado, lo que nos permite tomar decisiones más rápidas, flexibles y adaptadas a las necesidades reales de cada cliente.
+                            Hoy somos una empresa que impulsa proyectos personales, familiares y empresariales mediante tres líneas principales de financiamiento:
+                        </p>
+                        <ul class="lista-iconos">
+                    <li>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Crédito automotriz para vehículos nuevos modelos 2024, 2025 y 2026.</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Créditos para vivienda orientados a construir, comprar o mejorar tu patrimonio.</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Créditos empresariales para pequeñas y medianas empresas que necesitan capital para crecer.</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Planes personalizados según tu capacidad de pago y tu proyecto de vida o de negocio.</span>
+                    </li>
+                    <li>
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Acompañamiento cercano de asesores especializados, antes, durante y después del crédito.</span>
+                    </li>
+                    </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>Misión</h3>
+                        <p>
+                            Facilitar el acceso a <strong>vehículos nuevos, vivienda y capital para empresas</strong> mediante créditos con
+                            capital privado, brindando soluciones financieras responsables, transparentes y personalizadas que conviertan
+                            cada proyecto en una decisión inteligente y sostenible.ostenible.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid-2" style="margin-top: 1.8rem;">
+                    <div class="card">
+                        <h3>Visión</h3>
+                        <p>
+                        Ser la referencia en soluciones de crédito con capital privado en el país, reconocidos por la confianza que
+                        generamos, la calidad de nuestros procesos y la capacidad de acompañar a cada persona y negocio en las distintas
+                        etapas de su vida financiera.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Valores</h3>
+                        <p>Nuestro día a día se guía por principios que no negociamos:</p>
+                        <div class="chips-valores">
+                            <span class="chip">Transparencia absoluta</span>
+                            <span class="chip">Responsabilidad financiera</span>
+                            <span class="chip">Respeto por las personas</span>
+                            <span class="chip">Confidencialidad</span>
+                            <span class="chip">Innovación constante</span>
+                            <span class="chip">Servicio cercano</span>
+                            <span class="chip">Cumplimiento de compromisos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESO -->
+        <section id="proceso">
+            <div class="contenedor">
+                <h2 class="titulo-seccion">¿Cómo funciona tu crédito?</h2>
+                <p class="subtitulo-seccion">
+                    En pocos pasos puedes avanzar de la cotización a la entrega de tu auto nuevo. Diseñamos un flujo
+                    ágil y claro para que sepas exactamente qué sigue en cada etapa.
+                </p>
+
+                <div class="pasos">
+                    <div class="paso">
+                        <div class="paso-num">1</div>
+                        <h3>Explora tu auto ideal</h3>
+                        <p>Elige entre SUVs, camionetas, hatchbacks, sedanes o pick ups de modelos 2024, 2025 y 2026.</p>
+                    </div>
+                    <div class="paso">
+                        <div class="paso-num">2</div>
+                        <h3>Solicita tu preanálisis</h3>
+                        <p>Compártenos tus datos básicos y tu rango de enganche. Evaluamos tu perfil sin compromiso.</p>
+                    </div>
+                    <div class="paso">
+                        <div class="paso-num">3</div>
+                        <h3>Define tu plan</h3>
+                        <p>Con un asesor ajustas plazo, mensualidades y condiciones hasta encontrar el plan ideal.</p>
+                    </div>
+                    <div class="paso">
+                        <div class="paso-num">4</div>
+                        <h3>Formaliza y estrena</h3>
+                        <p>Se formaliza el crédito, se firma el contrato y coordinamos la entrega de tu nuevo auto.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CRÉDITOS PARA VIVIENDA -->
+    <section id="vivienda">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Créditos para vivienda</h2>
+            <p class="subtitulo-seccion">
+                Además de financiar vehículos, Excelencia Empresarial puede acompañarte en el camino hacia tu casa propia,
+                tomando como referencia las mejores prácticas del mercado hipotecario: requisitos claros, pasos definidos
+                y un acompañamiento cercano.
+            </p>
+
+            <div class="grid-2">
+                <!-- Requisitos principales -->
+                <div class="card">
+                    <h3>Requisitos para crédito de vivienda</h3>
+                    <ul class="lista-iconos">
+                        <li>
+                            <i class="fa-solid fa-id-card"></i>
+                            <span>Identificación oficial vigente (INE o pasaporte).</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-file-invoice-dollar"></i>
+                            <span>Comprobantes de ingresos (nómina, estados de cuenta o declaraciones fiscales de los últimos meses).</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-house-chimney"></i>
+                            <span>Comprobante de domicilio reciente (recibos de servicios, estados de cuenta, etc.).</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-briefcase"></i>
+                            <span>Antigüedad laboral mínima (generalmente de 6 a 12 meses en el empleo o giro actual).</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-chart-line"></i>
+                            <span>Buen historial en Buró de Crédito o explicación clara de situaciones pasadas.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-percent"></i>
+                            <span>Enganche mínimo, que suele ir de un 10% a 20% del valor aproximado de la vivienda.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-file-signature"></i>
+                            <span>Documentos de la vivienda a adquirir (datos del inmueble, precio aproximado, avalúo cuando se requiera).</span>
+                        </li>
+                    </ul>
+                    <p style="font-size:0.78rem; margin-top:0.6rem; opacity:0.85;">
+                        *Los requisitos exactos pueden cambiar según la política de la empresa y el perfil del solicitante.
+                    </p>
+                </div>
+
+                <!-- Proceso resumido -->
+                <div class="card">
+                    <h3>¿Cómo es el proceso?</h3>
+                    <ul class="lista-iconos">
+                        <li>
+                            <i class="fa-solid fa-clipboard-list"></i>
+                            <span><strong>1. Precalificación:</strong> se revisan ingresos, historial y monto máximo aproximado de crédito al que podría acceder la persona.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-folder-open"></i>
+                            <span><strong>2. Integración de expediente:</strong> se reúnen todos los documentos (identificación, comprobantes de ingreso, domicilio, etc.).</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-building"></i>
+                            <span><strong>3. Elección de vivienda:</strong> la persona selecciona la casa o departamento y se cotiza el valor aproximado para realizar un avalúo.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            <span><strong>4. Análisis y autorización:</strong> se evalúa capacidad de pago, valor del inmueble y se define el monto final y condiciones del crédito.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-pen-fancy"></i>
+                            <span><strong>5. Firma y formalización:</strong> se firma el contrato de crédito y la escritura ante notario, según aplique.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-key"></i>
+                            <span><strong>6. Entrega:</strong> se realiza el desembolso del crédito y la persona recibe su vivienda en las condiciones pactadas.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CRÉDITOS EMPRESARIALES PYMES -->
+    <section id="empresarial">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Créditos empresariales para pequeñas y medianas empresas</h2>
+            <p class="subtitulo-seccion">
+                También es posible apoyar a negocios en crecimiento: comercios, talleres, servicios y empresas que requieren
+                capital para invertir, equiparse o mejorar su flujo de efectivo. Aquí puedes mostrar de forma clara qué tipo
+                de crédito empresarial ofrecería Excelencia Empresarial y cómo se inspira en los mejores esquemas PyME.
+            </p>
+
+            <div class="grid-2">
+                <!-- Requisitos PyME -->
+                <div class="card">
+                    <h3>Requisitos para el crédito empresarial</h3>
+                    <ul class="lista-iconos">
+                        <li>
+                            <i class="fa-solid fa-building-user"></i>
+                            <span>La empresa debe estar formalmente constituida o registrada (persona física con actividad empresarial o persona moral).</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-file-circle-check"></i>
+                            <span>RFC y constancia de situación fiscal actualizada.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-scroll"></i>
+                            <span>Acta constitutiva y poderes del representante legal (en caso de persona moral).</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-scale-balanced"></i>
+                            <span>Estados financieros recientes (balance general, estado de resultados, flujo de efectivo) y, en ocasiones, estados de cuenta bancarios.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-file-lines"></i>
+                            <span>Declaraciones de impuestos de los últimos ejercicios, según el monto y tipo de crédito.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Comprobante de domicilio fiscal y del local o establecimiento donde opera la empresa.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-user-tie"></i>
+                            <span>Identificación oficial del representante legal y, en algunos casos, de socios o avales.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-lightbulb"></i>
+                            <span>Descripción o plan de negocio: para qué se utilizará el crédito (capital de trabajo, maquinaria, remodelación, inventario, etc.).</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Buen historial crediticio de la empresa y/o de las personas relacionadas, o explicación clara de situaciones anteriores.</span>
+                        </li>
+                    </ul>
+                    <p style="font-size:0.78rem; margin-top:0.6rem; opacity:0.85;">
+                        *Al igual que en vivienda, los requisitos exactos dependen del monto, plazo y política de la empresa.
+                    </p>
+                </div>
+
+                <!-- Proceso PyME -->
+                <div class="card">
+                    <h3>Proceso de un crédito empresarial</h3>
+                    
+                    <ul class="lista-iconos">
+                        <li>
+                            <i class="fa-solid fa-hand-holding-dollar"></i>
+                            <span><strong>1. Definir el objetivo del crédito:</strong> capital de trabajo, compra de equipo, ampliación, remodelación, compra de vehículos de flotilla, etc.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-list-check"></i>
+                            <span><strong>2. Precalificación:</strong> revisión inicial del negocio (ventas, antigüedad, tipo de giro) y del rango de monto que podría ser viable.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-folder-tree"></i>
+                            <span><strong>3. Integración de documentos:</strong> RFC, acta constitutiva, estados financieros, estados de cuenta bancarios y documentación del representante legal.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-microscope"></i>
+                            <span><strong>4. Análisis de riesgo:</strong> se evalúa la capacidad de pago del negocio, su historial y las garantías disponibles.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-file-contract"></i>
+                            <span><strong>5. Propuesta de crédito:</strong> se definen monto aprobado, tasa, plazo, tipo de crédito (simple, revolvente, mixto) y condiciones de pago.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-handshake"></i>
+                            <span><strong>6. Firma y disposición:</strong> se firma el contrato y se pone el crédito a disposición de la empresa (depósito o línea para disposiciones).</span>
+                        </li>
+                    </ul>
+                    <p style="font-size:0.78rem; margin-top:0.6rem; opacity:0.9;">
+                        En <strong>Excelencia Empresarial</strong> buscamos simplificar este proceso
+                        para pequeñas y medianas empresas, con asesoría clara y tiempos de respuesta competitivos.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Opcional: mini tabla de ejemplos de uso -->
+            <div class="card" style="margin-top:1.8rem;">
+                <h3>Ejemplos de uso del crédito PyME</h3>
+                <ul class="lista-iconos">
+                    <li>
+                        <i class="fa-solid fa-store"></i>
+                        <span>Renovar inventario para temporada alta (comercios minoristas).</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                        <span>Comprar maquinaria o herramientas especializadas (talleres y pequeños fabricantes).</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <span>Invertir en tecnología, software o marketing digital para crecer ventas.</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-truck"></i>
+                        <span>Adquirir vehículos de reparto o flotillas ligeras para mejorar la logística.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+        <!-- CATALOGO -->
+        <section id="catalogo">
+            <div class="contenedor">
+                <h2 class="titulo-seccion">Catálogo de vehículos</h2>
+                <p class="subtitulo-seccion">
+                    Te dejamos espacios para que puedas cargar tus vehículos disponibles. En cada tarjeta puedes colocar
+                    la <strong>imagen</strong> del auto, el <strong>nombre</strong>, el <strong>enganche</strong> y la <strong>mensualidad</strong>.
+                </p>
+
+                <p class="filtro-legend">Filtra por tipo de vehículo y descubre las opciones que mejor se adaptan a tu estilo de vida.</p>
+
+                <div class="categorias-tabs">
+                    <button class="tab activo" data-target="suv">SUV's</button>
+                    <button class="tab" data-target="hb">HB (Hatchback)</button>
+                    <button class="tab" data-target="sedan">Sedán</button>
+                    <button class="tab" data-target="pickup">Pick Up</button>
+                </div>
+
+                <!-- SUV -->
+                <div class="categoria activa" id="cat-suv">
+                    <h3 style="margin-bottom:0.8rem;color:var(--color-primario);">SUV's</h3>
+                    <div class="grid-autos">
+                        <!-- Tarjeta 1 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <!-- Reemplaza la imagen por la foto del vehículo -->
+                                <img src="img/suv1.jpg" alt="NISSAN KICKS 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>NISSAN KICKS</h4>
+                                <div class="precio-detalle">
+                                    <div>
+                                        <span>Enganche desde</span>
+                                        <strong>$51,990 MXN</strong>
+                                    </div>
+                                    <div>
+                                        <span>Mensualidad desde</span>
+                                        <strong>$10,479.10 MXN</strong>
+                                    </div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Plan personalizado</span>
+                                    <button class="btn-mas">
+                                        Detalles <i class="fa-solid fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tarjeta 2 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv2.jpg" alt="MAZDA CX-30 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>MAZDA CX-30</h4>
+                                <div class="precio-detalle">
+                                    <div>
+                                        <span>Enganche desde</span>
+                                        <strong>$44,190 MXN</strong>
+                                    </div>
+                                    <div>
+                                        <span>Mensualidad desde</span>
+                                        <strong>$8,906.94 MXN</strong>
+                                    </div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Plan personalizado</span>
+                                    <button class="btn-mas">
+                                        Detalles <i class="fa-solid fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tarjetas 3 a 15 SUV (copiar y editar estos bloques según tus autos) -->
+                        <!-- Solo cambia: src, alt, nombre, enganche y mensualidad -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv3.jpg" alt="VOLKSWAGEN TAOS">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>VOLKSWAGEN TAOS</h4>
+                                <div class="precio-detalle">
+                                    <div>
+                                        <span>Enganche desde</span>
+                                        <strong>$48,928 MXN</strong>
+                                    </div>
+                                    <div>
+                                        <span>Mensualidad desde</span>
+                                        <strong>$9,861.93 MXN</strong>
+                                    </div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Plan especial</span>
+                                    <button class="btn-mas">
+                                        Detalles <i class="fa-solid fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv4.jpg" alt="TOYOTA RAV4">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>TOYOTA RAV4</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$57,710 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$11,632.03 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Uso familiar</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv5.jpg" alt="KIA SELTOS 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>KIA SELTOS</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$46,990 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$9,471.30 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Crédito flexible</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 6 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv6.jpg" alt="HYUNDAI CRETA 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>HYUNDAI CRETA</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$43,270 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$8,721.50 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Plan ejecutivo</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 7 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv7.jpg" alt="CHEVROLET TRACKER 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>CHEVROLET TRACKER</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$52,090 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$10,499.26 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Familiar</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 8 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv8.jpg" alt="MG HS 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>MG HS</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$59,990 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$12,091.58 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Plan joven</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 9 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv9.jpg" alt="RENAULT DUSTER 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>RENAULT DUSTER</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$47,950 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$9,664.80 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Uso mixto</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 10 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv10.jpg" alt="HONDA HR-V 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>HONDA HR-V</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$59,290 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$11,950.49 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Crédito empresarial</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 11 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv11.jpg" alt="VOLKSWAGEN TIGUAN 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>VOLKSWAGEN TIGUAN</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$59,999 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$12,093.40 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Plan familiar</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 12 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv12.jpg" alt="TOYOTA COROLLA CROSS 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>TOYOTA COROLLA CROSS</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$54,400 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$10,964.86 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Plan ejecutivo</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 13 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv13.jpg" alt="KIA SONET 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>KIA SONET</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$39,220 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$7,905.18 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Crédito tradicional</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 14 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv14.jpg" alt="MAZDA CX-5 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>MAZDA CX-5</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$55,190 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$11,124.10 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Plan empresas</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 15 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/suv15.jpg" alt="FORD TERRITORY 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>FORD TERRITORY</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$55,990 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$11,285.34 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Crédito a medida</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- CAMIONETAS -->
+
+                <!-- HB -->
+                <div class="categoria" id="cat-hb">
+                    <h3 style="margin-bottom:0.8rem;color:var(--color-primario);">HB (Hatchback)</h3>
+                    <div class="grid-autos">
+                        <!-- 15 espacios HB -->
+                        <!-- 1 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb1.jpg" alt="CHEVROLET AVEO HB 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>CHEVROLET AVEO</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$23,990 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$4,835.42 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 2 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb2.jpg" alt="KIA K3 HB 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>KIA K3 HB</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$35,530 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$7,125.15 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb3.jpg" alt="NISSAN MARCH 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>NISSAN MARCH</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$29,190 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$5,883.54 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 4 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb4.jpg" alt="HYUNDAI GRAND I10 HB 2026 ">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>HYUNDAI GRAND I10 HB</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$28,050 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$5,653.76 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 5 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb5.jpg" alt="MAZDA 2 HB 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>MAZDA 2 HB</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$33,190 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$6,689.78 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 6 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb6.jpg" alt="RENAULT KWID 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>RENAULT KWID HB</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$24,750 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$4,988.61 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 7 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb7.jpg" alt="VOLKSWAGEN POLO TRACK 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>VOLKSWAGEN POLO TRACK</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$33,549 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$6,762.14 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 8 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb8.jpg" alt="SEAT IBIZA 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>SEAT IBIZA</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$35,790 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$7,213.83 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 9 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb9.jpg" alt="MG 3 HB 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>MG 3 HB</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$29,990 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$6,044.78 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 10 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb10.jpg" alt="TOYOTA YARIS HB 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>TOYOTA YARIS HB</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$31,640 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$6,377.36 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 11 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb11.jpg" alt="MAZDA 3 ISPORT HB 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>MAZDA 3 I SPORT HB</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$45,890 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$9,249.59 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 12 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb12.jpg" alt="SUZUKI SWIFT 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>SUZUKI SWIFT</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$32,499 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$6,550.50 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 13 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb13.jpg" alt="SUZUKI IGNIS 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>SUZUKI IGNIS</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$28,999 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$5,845.05 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 14 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb14.jpg" alt="FIAT ARGO 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>FIAT ARGO</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$32,190 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$6,488.22 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 15 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/hb15.jpg" alt="VOLKSWAGEN GOLF GTI 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>VOLKSWAGEN GOLF GTI</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$83,999 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$16,930.84 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Ciudad</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- SEDAN -->
+                <div class="categoria" id="cat-sedan">
+                    <h3 style="margin-bottom:0.8rem;color:var(--color-primario);">Sedán</h3>
+                    <div class="grid-autos">
+                        <!-- 15 espacios sedán -->
+                        <!-- 1 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan1.jpg" alt="NISSAN VERSA 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>NISSAN VERSA</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$39,890 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$8,040.23 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 2 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan2.jpg" alt="CHEVROLET AVEO SEDAN 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>CHEVROLET AVEO SEDAN</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$339,900 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$6,851.02 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 3 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan3.jpg" alt="KIA K3 SEDAN 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>KIA K3 L SEDAN</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$40,570 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$8,177.20 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 4 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan4.jpg" alt="MG 5 STYLE 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>MG 5 STYLE</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$29,990 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$6,044,78 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 5 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan5.jpg" alt="VOLKSWAGEN VIRTUS HIGHLINE 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>VOLKSWAGEN VIRTUS HIGHLINE</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$44,449 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$9,969.22 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 6 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan6.jpg" alt="NISSAN SENTRA SENSE 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>NISSAN SENTRA SENSE</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$36,290 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$7,314.61 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 7 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan7.jpg" alt="MAZDA 3 SEDAN 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>MAZDA 3 SEDAN</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$40,390 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$8,141.01 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 8 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan8.jpg" alt="YARIS SEDAN 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>YARIS SEDAN</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$32,170 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$6,484.19 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 9 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan9.jpg" alt="KIA K4 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>KIA K4</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$40,570 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$8,177.29 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 10 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan10.jpg" alt="DODGE ATTITUDE R/T 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>DODGE ATTITUDE R/T</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$38,390 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$7,737.89 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 11 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan11.jpg" alt="TOYOTA PRIUS HYBRID 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>TOYOTA PRIUS HYBRID</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$50,670 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$10,213.05 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 12 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan12.jpg" alt="HONDA CIVIC 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>HONDA CIVIC</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$60,590 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$12,212.52 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 13 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan13.jpg" alt="VOLKSWAGEN JETTA 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>VOLKSWAGEN JETTA</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$43,949 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$8.858.36 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 14 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan14.jpg" alt="HONDA CITY 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>HONDA CITY</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$40,890 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$8,241,79 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 15 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/sedan15.jpg" alt="HYUNDAI GRAND i10 SD GL Mid TM 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>HYUNDAI GRAND i10 SD GL Mid</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$32,740 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$6,599.07 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Confort</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- PICKUP -->
+                <div class="categoria" id="cat-pickup">
+                    <h3 style="margin-bottom:0.8rem;color:var(--color-primario);">Pick Up</h3>
+                    <div class="grid-autos">
+                        <!-- 15 espacios pick up -->
+                        <!-- 1 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup1.jpg" alt="NISSAN NP300 CHASIS 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>NISSAN NP300 CHASIS</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$44,690 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$9,007.72 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup2.jpg" alt="TOYOTA HILUX 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>TOYOTA HILUX</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$49,640 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$10,005.44 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 3 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup3.jpg" alt="CHEVROLET S10 MAX 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>CHEVROLET S10 MAX CREW CAB.</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$36,360 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$7,328.72 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 4 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup4.jpg" alt="VOLKSWAGEN SAVEIRO ROBUST 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>VOLKSWAGEN SAVEIRO ROBUST</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$34,190 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$6,883.07 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 5 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup5.jpg" alt="RAM 700 LARAMIE CVT TURBO 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>RAM 700 LARAMIE CVT TURBO</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$48,790 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$9,834.11 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 6 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup6.jpg" alt="RAM 1200 TRADESMAN CREW CAB 2026">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2026</span>
+                                <h4>RAM 1200 TRADESMAN CREW CAB</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$50,490 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$10,176.76 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 7 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup7.jpg" alt="MITSUBISHI L200 GLS 4x4 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>MITSUBISHI L200 GLS 4x4</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$57,310 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$11,551.40 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 8 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup8.jpg" alt="FORD F-150 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>FORD F-150</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$100,810 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$19,647.40 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 9 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup9.jpg" alt="TOYOTA TACOMA SR 4x2 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>TOYOTA TACOMA SR 4x2</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$77,790 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$15,007.49 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 10 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup10.jpg" alt="JAC FRISON T8 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>JAC FRISON T8</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$46,800 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$8,761.14 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 11 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup11.jpg" alt="VOLKSWAGEN AMAROK 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>VOLKSWAGEN AMAROK</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$72,222 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$13,885.20 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- 12 -->
+                        <div class="tarjeta-auto">
+                            <div class="tarjeta-auto-img">
+                                <img src="img/pickup12.jpg" alt="FORD RANGER 2025">
+                            </div>
+                            <div class="tarjeta-auto-contenido">
+                                <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                                <h4>FORD RANGER</h4>
+                                <div class="precio-detalle">
+                                    <div><span>Enganche desde</span><strong>$75,090 MXN</strong></div>
+                                    <div><span>Mensualidad desde</span><strong>$14,463.27 MXN</strong></div>
+                                </div>
+                                <div class="tarjeta-auto-footer">
+                                    <span class="tag-plan">Trabajo pesado</span>
+                                    <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                            </div>
+                    </div>
+                     <!-- 13 -->
+                     <div class="tarjeta-auto">
+                        <div class="tarjeta-auto-img">
+                            <img src="img/pickup13.jpg" alt="BYD SHARK GL 2025">
+                        </div>
+                        <div class="tarjeta-auto-contenido">
+                            <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                            <h4>BYD SHARK GL</h4>
+                            <div class="precio-detalle">
+                                <div><span>Enganche desde</span><strong>$89,998 MXN</strong></div>
+                                <div><span>Mensualidad desde</span><strong>$17,468.13 MXN</strong></div>
+                            </div>
+                            <div class="tarjeta-auto-footer">
+                                <span class="tag-plan">Trabajo pesado</span>
+                                <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- 14 -->
+                     <div class="tarjeta-auto">
+                        <div class="tarjeta-auto-img">
+                            <img src="img/pickup14.jpg" alt="FORD MAVERICK XLT 2025">
+                        </div>
+                        <div class="tarjeta-auto-contenido">
+                            <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                            <h4>FORD MAVERICK XLT</h4>
+                            <div class="precio-detalle">
+                                <div><span>Enganche desde</span><strong>$73,710 MXN</strong></div>
+                                <div><span>Mensualidad desde</span><strong>$14,185.12 MXN</strong></div>
+                            </div>
+                            <div class="tarjeta-auto-footer">
+                                <span class="tag-plan">Trabajo pesado</span>
+                                <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- 15 -->
+                     <div class="tarjeta-auto">
+                        <div class="tarjeta-auto-img">
+                            <img src="img/pickup15.jpg" alt="RENAULT OROCH ZEN 2025">
+                        </div>
+                        <div class="tarjeta-auto-contenido">
+                            <span class="tag-anio"><i class="fa-solid fa-calendar"></i> Modelo 2025</span>
+                            <h4>RENAULT OROCH ZEN</h4>
+                            <div class="precio-detalle">
+                                <div><span>Enganche desde</span><strong>$42,400 MXN</strong></div>
+                                <div><span>Mensualidad desde</span><strong>$7,874.28 MXN</strong></div>
+                            </div>
+                            <div class="tarjeta-auto-footer">
+                                <span class="tag-plan">Trabajo pesado</span>
+                                <button class="btn-mas">Detalles <i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS Y FAQ -->
+    <section>
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Clientes que ya manejan su auto</h2>
+            <p class="subtitulo-seccion">
+                Cada crédito aprobado es una historia de avance personal o profesional. Estos son algunos ejemplos de lo que buscamos lograr contigo.
+            </p>
+
+            <div class="testimonios">
+                <div class="testimonio">
+                    <p>
+                        “Pensé que sería complicado estrenar auto sin historial perfecto en bancos. Aquí me explicaron cada opción
+                        con claridad y encontré una mensualidad que puedo pagar sin ahorcarme.”
+                    </p>
+                    <strong>Ana · SUV urbana 2025</strong>
+                </div>
+                <div class="faq">
+                    <div class="faq-item">
+                        <h4>¿Necesito historial bancario impecable?</h4>
+                        <p>No necesariamente. Analizamos tu situación real y tu capacidad de pago, no solo un número.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>¿Los vehículos son nuevos?</h4>
+                        <p>Sí, trabajamos con vehículos nuevos modelos 2024, 2025 y 2026.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>¿Puedo adelantar pagos?</h4>
+                        <p>Dependiendo del plan, puedes realizar pagos anticipados. Tu asesor te explicará las condiciones del contrato.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AVISO DE PRIVACIDAD (RESUMIDO) -->
+    <section id="aviso">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Aviso de privacidad</h2>
+            <p class="subtitulo-seccion">
+                Cuidar tus datos es tan importante como cuidar la seguridad de tu vehículo. Este es un resumen de cómo tratamos tu información.
+            </p>
+
+            <div class="texto-legal">
+                <p>
+                    <strong>Excelencia Empresarial</strong>, en su carácter de responsable del tratamiento de datos personales,
+                    informa que la información que nos compartes será utilizada exclusivamente para evaluar, originar,
+                    administrar y, en su caso, mejorar los créditos que otorgamos y los servicios relacionados.
+                </p>
+
+                <h3>Datos que podemos solicitar</h3>
+                <ul>
+                    <li>Datos de identificación y contacto (nombre, teléfono, correo electrónico, domicilio).</li>
+                    <li>Datos laborales y patrimoniales necesarios para evaluar tu capacidad de pago.</li>
+                    <li>Información relacionada con el vehículo y el crédito solicitado.</li>
+                </ul>
+
+                <h3>Finalidades principales</h3>
+                <ul>
+                    <li>Realizar análisis de crédito y verificación de información.</li>
+                    <li>Formalizar los contratos de crédito y sus garantías.</li>
+                    <li>Dar seguimiento a pagos, renovaciones y aclaraciones.</li>
+                </ul>
+
+                <h3>Derechos ARCO</h3>
+                <p>
+                    Puedes ejercer tus derechos de acceso, rectificación, cancelación u oposición (ARCO), así como
+                    revocar tu consentimiento, escribiendo al correo que se indica en la sección de contacto.
+                    Te responderemos en los plazos establecidos por la normatividad aplicable.
+                </p>
+
+                <p style="margin-top:0.4rem;">
+                    La versión completa de este aviso de privacidad estará disponible en nuestras oficinas y podrá
+                    ser consultada mediante solicitud directa con tu asesor.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+        <div class="contenedor">
+            <h2 class="titulo-seccion">Hablemos de tu próximo credito</h2>
+            <p class="subtitulo-seccion">
+                Compártenos tus datos y con gusto un asesor de Excelencia Empresarial te contactará para ayudarte
+                a encontrar la mejor opción de crédito automotriz, de vivienda o empresarial PyME.
+            </p>
+            </p>
+
+            <div class="contacto-grid">
+                <form class="formulario">
+                    <div class="form-row">
+                        <div class="campo">
+                            <label for="nombre">Nombre completo</label>
+                            <input id="nombre" type="text" placeholder="Escribe tu nombre" required>
+                        </div>
+                        <div class="campo">
+                            <label for="telefono">Teléfono</label>
+                            <input id="telefono" type="tel" placeholder="10 dígitos" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="campo">
+                            <label for="correo">Correo electrónico</label>
+                            <input id="correo" type="email" placeholder="tucorreo@ejemplo.com" required>
+                        </div>
+                        <div class="campo">
+                            <label for="tipo-auto">Tipo de vehículo</label>
+                            <select id="tipo-auto">
+                                <option value="">Selecciona una opción</option>
+                                <option value="suv">SUV</option>
+                                <option value="camioneta">Camioneta</option>
+                                <option value="hb">HB / Hatchback</option>
+                                <option value="sedan">Sedán</option>
+                                <option value="pickup">Pick Up</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="campo">
+                        <label for="enganche">Enganche aproximado (%)</label>
+                        <input id="enganche" type="number" min="0" max="100" placeholder="Ej. 15">
+                    </div>
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" placeholder="Cuéntanos qué estás buscando..."></textarea>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:0.5rem;margin:0.5rem 0 0.9rem;">
+                        <input type="checkbox" id="aviso-check" style="width:auto;">
+                        <label for="aviso-check" style="font-size:0.78rem;">
+                            He leído y acepto el <a href="#aviso" style="color:var(--color-secundario);text-decoration:underline;">aviso de privacidad</a>.
+                        </label>
+                    </div>
+                    <button type="submit" class="btn-primario" style="width:100%;">
+                        Enviar solicitud
+                    </button>
+                </form>
+
+                <div class="info-contacto">
+                    <h3 style="color:var(--color-primario);margin-bottom:0.5rem;">Datos de contacto</h3>
+                    <p>
+                        Nuestro equipo está listo para ayudarte a estrenar el auto que te mereces.
+                        Podemos asesorarte por teléfono, correo o redes sociales.
+                    </p>
+                    <ul>
+                        <li><i class="fa-solid fa-phone"></i> <span>(000) 000 00 00</span></li>
+                        <li><i class="fa-solid fa-envelope"></i> <span>contacto@excelenciaempresarial.com</span></li>
+                        <li><i class="fa-solid fa-location-dot"></i> <span>Dirección física de tu empresa</span></li>
+                    </ul>
+                    <p style="margin-top:0.6rem;">Síguenos en redes:</p>
+                    <div class="redes">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    <p style="font-size:0.8rem;margin-top:1rem;opacity:0.9;">
+                        Horario de atención:<br>
+                        Lunes a viernes de 9:00 a 18:00 hrs · Sábados de 9:00 a 14:00 hrs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="contenedor footer-contenido">
+            <div>
+                &copy; <span id="anio-actual"></span> Excelencia Empresarial. Todos los derechos reservados.
+            </div>
+            <div class="footer-links">
+                <a href="#nosotros">Nosotros</a>
+                <a href="#catalogo">Catálogo</a>
+                <a href="#aviso">Aviso de privacidad</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Año actual en el footer
+        document.getElementById('anio-actual').textContent = new Date().getFullYear();
+
+        // Tabs de categorías
+        const tabs = document.querySelectorAll('.tab');
+        const categorias = {
+            suv: document.getElementById('cat-suv'),
+            hb: document.getElementById('cat-hb'),
+            sedan: document.getElementById('cat-sedan'),
+            pickup: document.getElementById('cat-pickup')
+        };
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('activo'));
+                tab.classList.add('activo');
+
+                const target = tab.getAttribute('data-target');
+
+                for (const key in categorias) {
+                    categorias[key].classList.remove('activa');
+                }
+                categorias[target].classList.add('activa');
+
+                // Reiniciar animación de tarjetas cuando cambias de categoría
+                const cards = categorias[target].querySelectorAll('.tarjeta-auto');
+                cards.forEach(card => {
+                    card.classList.remove('visible');
+                });
+                // Forzar que el observer vuelva a evaluar
+                setTimeout(() => observer.observeMultiple(cards), 50);
+            });
+        });
+
+        // IntersectionObserver para animar tarjetas de autos al hacer scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.15
+        });
+
+        // Helper para observar múltiples tarjetas
+        observer.observeMultiple = function (cards) {
+            cards.forEach(card => observer.observe(card));
+        };
+
+        const tarjetasIniciales = document.querySelectorAll('.tarjeta-auto');
+        observer.observeMultiple(tarjetasIniciales);
+
+        // Controles de carrusel (flechas por categoría)
+        const controlesCarrusel = document.querySelectorAll('.slider-controles');
+
+     controlesCarrusel.forEach(ctrl => {
+     const targetId = ctrl.dataset.target;
+     const contenedor = document.querySelector(`#${targetId} .grid-autos`);
+     if (!contenedor) return;
+
+     const prevBtn = ctrl.querySelector('.prev');
+     const nextBtn = ctrl.querySelector('.next');
+     const scrollAmount = 320; // píxeles que se mueve por clic
+
+     prevBtn.addEventListener('click', () => {
+        contenedor.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+    });
+
+     nextBtn.addEventListener('click', () => {
+        contenedor.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    });
+});
+    </script>
+
+</body>
+</html>
